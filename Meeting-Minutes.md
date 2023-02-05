@@ -6,4 +6,5 @@ February 2, 2023:
     - Update the README
     - Continue work on the SRS Document
 February 5, 2023: 
+-We wrote the user stories
 
