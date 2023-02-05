@@ -1,5 +1,5 @@
 #Buyer
-Buyer Story 1: 
+## Buyer Story 1: 
 As a buyer, I want to be able to shop from a different variety of sellers
 * Scenario: The user has successfully logged in to their account and is now on the home page of Shoe Shop. They are able to look through the variety of sellers’ products on the application.
 ## Buyer Story 2:
@@ -55,18 +55,18 @@ As a seller, I should be able to create an account as a seller.
 
 # Admin
 
-Admin Story 1:
+## Admin Story 1:
 As an admin, I should be able to block any product
 Scenario: Given the user is logged in and has admin permissions, when viewing a product, they will have the option to remove it from the website if the item being sold is not a pair of shoes. 
-Admin Story 2:
+## Admin Story 2:
 As an admin, I should be able to delete a user’s account 
 Scenario: Given the user is logged in and has admin permissions, when viewing an account hosted on the site, the admin will have the ability to delete the user's account if they are violating any guidelines.
-Admin Story 3: 
+## Admin Story 3: 
 As an admin, I should be able to approve products.
 Scenario: Given the user has admin permissions, the user should be able to approve products to be sold before they are posted on the platform.
-Admin Story 4:
+## Admin Story 4:
 As an admin, I should be able to view sales that have been made
 Scenario: Given the user has admin permissions, the user should be able to monitor all sales that have been made to keep track of what is currently popular with buyers.
-Admin Story 5:
+## Admin Story 5:
 As an admin, I should be able to view the names and emails of each account created.
 Scenario: Given the user has admin permissions, the user should be able to view details of the the users, in case they need to be contacted by an admin for any reason
