@@ -9,3 +9,6 @@
 # February 5, 2023: 
 - We wrote the user stories
 
+# February 7, 2023
+- Completed the pull requests 
+- Worked on SRS Sheet 
