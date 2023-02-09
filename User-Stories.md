@@ -28,7 +28,7 @@ Scenario: Given the seller has an account and seller has product that has been a
 As a seller, I should be able to create an account as a seller.
 Scenario: Given user has the materials required to create an account, the seller should be able to create a new account
 
-## User Story ID:7:
+## User Story #7:
 ### Receive Payment
 As a seller, I Should be able to receive payments when my products are sold.
 Scenario: Given seller has an account and seller has product approved by admin and seller has products listed on the website and buyers have purchased sellers products and seller has bank information on his/her account then seller should be able to receive payments.
