@@ -48,7 +48,7 @@ Scenario: Given the user has admin permissions, the user should be able to monit
 As an admin, I should be able to view the names and emails of each account created.
 Scenario: Given the user has admin permissions, the user should be able to view details of the the users, in case they need to be contacted by an admin for any reason
 
-####Task Breakdown: 
+#### Task Breakdown: 
 1. Create a database to hold user information
 2. Create a function that verifies user is admin
 3. Create a function that returns all usernames and emails of existing accounts
