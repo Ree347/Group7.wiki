@@ -3,15 +3,30 @@
 As a buyer, I want to be able to shop from a different variety of sellers
 Scenario: The user has successfully logged in to their account and is now on the home page of Shoe Shop. They are able to look through the variety of sellers’ products on the application.
 
+#### Task Breakdown:
+1.  Create a database for objects 
+2.  Create a function that allows for sellers add objects to the database
+3.  Create a function for users to view the objects in the database 
+4.  Create a function where buyers can buy object of choice 
+
+
 ## User Story #2:
 #### Searching
 As a buyer, i want to be able to search for products 
 Scenario: Given the user has logged in and is at the homepage of Shoe shop. The user can use the search bar to search any specific item they were looking for.
 
+#### Task Breakdown:
+1. Create a function for buyer to search specific items by name 
+
 ## User Story #3:
 ### Filling Cart
 As a buyer, I want to be able to add items to my cart
 Scenario: Given the user is logged in, they will be able to add a variety of items to a cart for later purchase. 
+
+#### Task Breakdown:
+1. Create a function that allows user to group items they show interest, in a list(cart) 
+2. Create a function that allows user to remove items from the list(cart)
+2. Create a function that allows user to buy items from list(cart)
 
 ## User Story #4:
 ### Change Price 
