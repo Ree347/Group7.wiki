@@ -50,6 +50,11 @@ Scenario: Given user has the materials required to create an account, the seller
 As a seller, I Should be able to receive payments when my products are sold.
 Scenario: Given seller has an account and seller has product approved by admin and seller has products listed on the website and buyers have purchased sellers products and seller has bank information on his/her account then seller should be able to receive payments.
 
+#### Task Breakdown:
+1. Create a payment table in database for sellers.
+2. Create a function that determines seller has payment information stored in seller account. 
+3. Create a function that distributes payments to sellers account each time a buyer purchases seller’s products.
+
 ## User Story #8:
 ### Delete Account
 As an admin, I should be able to delete a user’s account 
