@@ -60,10 +60,21 @@ Scenario: Given seller has an account and seller has product approved by admin a
 As an admin, I should be able to delete a user’s account 
 Scenario: Given the user is logged in and has admin permissions, when viewing an account hosted on the site, the admin will have the ability to delete the user's account if they are violating any guidelines.
 
+#### Task Breakdown:
+1. Create a admin table within store database.
+2. Create a function that identifies user is admin.
+3. Create a function that will allow admin select accounts.
+4. Create a function that will allow admin to delete accounts.
+
 ## User Story #9:
 ### View Sales
 As an admin, I should be able to view sales that have been made
 Scenario: Given the user has admin permissions, the user should be able to monitor all sales that have been made to keep track of what is currently popular with buyers.
+
+#### Task Breakdown:
+1. Create a table in store database that contains all sales information
+2. Create a function that authenticates user is admin.
+3. Create a function that will be identify how many times a item has been purchased.
 
 ## User Story #10:
 ### View Accounts 
