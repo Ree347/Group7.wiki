@@ -12,11 +12,11 @@ Scenario: The user has successfully logged in to their account and is now on the
 
 ## User Story #2:
 #### Searching
-As a buyer, i want to be able to search for products 
+As a buyer, I want to be able to search for products 
 Scenario: Given the user has logged in and is at the homepage of Shoe shop. The user can use the search bar to search any specific item they were looking for.
 
 #### Task Breakdown:
-1. Create a function for buyer to search specific items by name 
+1. Create a function for user to search specific items by name 
 
 ## User Story #3:
 ### Filling Cart
