@@ -34,16 +34,16 @@ Scenario: Given the user is logged in, they will be able to add a variety of ite
 ### Change Price 
 As a seller, I should be able to update the price of my products.
 Scenario: Given the seller has an account and seller has a product that has been approved by admin and has been listed on the website, seller should be able to update the price of the product
-
-## User Story #5:
-### Setting Price 
-As a seller, I should be able to set the price of my products.
-Scenario: Given the seller has an account and seller has product that has been approved by admin and listed on the website them seller should be able to set the price of the product for the website
+Tasks: 
+1. create a database to save products details in it.
+2. create a function so that seller can make any required changes to the product.
 
 ## User Story #6:
 ### Making an Account
 As a seller, I should be able to create an account as a seller.
 Scenario: Given user has the materials required to create an account, the seller should be able to create a new account
+Tasks:
+1. create the function which will store seller details into it.
 
 ## User Story #7:
 ### Receive Payment
