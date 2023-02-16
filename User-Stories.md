@@ -36,16 +36,16 @@ As a seller, I should be able to update the price of my products.
 Scenario: Given the seller has an account and seller has a product that has been approved by admin and has been listed on the website, seller should be able to update the price of the product
 Tasks: 
 1. create a database to save products details in it.
-2. create a function so that seller can make any required changes to the product.
+2. create a function so that seller can update the price of the product.
 
-## User Story #6:
+## User Story #5:
 ### Making an Account
 As a seller, I should be able to create an account as a seller.
 Scenario: Given user has the materials required to create an account, the seller should be able to create a new account
 Tasks:
 1. create the function which will store seller details into it.
 
-## User Story #7:
+## User Story #6:
 ### Receive Payment
 As a seller, I Should be able to receive payments when my products are sold.
 Scenario: Given seller has an account and seller has product approved by admin and seller has products listed on the website and buyers have purchased sellers products and seller has bank information on his/her account then seller should be able to receive payments.
@@ -53,30 +53,30 @@ Scenario: Given seller has an account and seller has product approved by admin a
 #### Task Breakdown:
 1. Create a payment table in database for sellers.
 2. Create a function that determines seller has payment information stored in seller account. 
-3. Create a function that distributes payments to sellers account each time a buyer purchases seller’s products.
+3. Create a function that distributes payments to sellers account each time a buyer purchases seller’s product.
 
-## User Story #8:
+## User Story #7:
 ### Delete Account
-As an admin, I should be able to delete a user’s account 
+As an admin, I should be able to delete a user’s account. 
 Scenario: Given the user is logged in and has admin permissions, when viewing an account hosted on the site, the admin will have the ability to delete the user's account if they are violating any guidelines.
 
 #### Task Breakdown:
-1. Create a admin table within store database.
+1. Create an admin table within store database.
 2. Create a function that identifies user is admin.
 3. Create a function that will allow admin select accounts.
 4. Create a function that will allow admin to delete accounts.
 
-## User Story #9:
+## User Story #8:
 ### View Sales
-As an admin, I should be able to view sales that have been made
+As an admin, I should be able to view sales that have been made.
 Scenario: Given the user has admin permissions, the user should be able to monitor all sales that have been made to keep track of what is currently popular with buyers.
 
 #### Task Breakdown:
 1. Create a table in store database that contains all sales information
 2. Create a function that authenticates user is admin.
-3. Create a function that will be identify how many times a item has been purchased.
+3. Create a function that will be identify how many times an item has been purchased.
 
-## User Story #10:
+## User Story #9:
 ### View Accounts 
 As an admin, I should be able to view the names and emails of each account created.
 Scenario: Given the user has admin permissions, the user should be able to view details of the the users, in case they need to be contacted by an admin for any reason
