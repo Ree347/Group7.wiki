@@ -43,7 +43,9 @@ Tasks:
 As a seller, I should be able to create an account as a seller.
 Scenario: Given user has the materials required to create an account, the seller should be able to create a new account
 Tasks:
-1. create the function which will store seller details into it.
+1. create the database that will store seller details in it.
+2. Create a function which will invoke seller to enter his details.
+3. Create a function that will navigate seller into respective account.
 
 ## User Story #6:
 ### Receive Payment
