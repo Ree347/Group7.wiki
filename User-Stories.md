@@ -33,7 +33,8 @@ Scenario: Given the user is logged in, they will be able to add a variety of ite
 ### Adjust Price 
 As a seller, I should be able to update the price of my products.
 Scenario: Given the seller has an account and seller has a product that has been approved by admin and has been listed on the website, seller should be able to update the price of the product
-### Task Break Down: 
+
+#### Task Break Down: 
 1. Create a database to store products details 
 2. Create a function so that seller can update the price of the product.
 
@@ -41,7 +42,8 @@ Scenario: Given the seller has an account and seller has a product that has been
 ### Creating an Account
 I should be able to create an account as a seller.
 Scenario: Given user has the materials required to create an account, the seller should be able to create a new account
-Tasks:
+
+#### Task Break Down:
 1. Create a function which will allow a user to enter in their details.
 2. create the database that will store user information.
 3. Create a function that will give the user the proper functionality of their user type.
