@@ -1,9 +1,9 @@
 # User Story 1
-## 
+## Purchase a product 
 # User Story 2 
-##
+## 
 # User Story 3
-##
+## Add
 # User Story 4
 
 ## Update the product price
