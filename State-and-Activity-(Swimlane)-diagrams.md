@@ -1,9 +1,15 @@
 # User Story 1
+
 ## Purchase a product 
+
 # User Story 2 
-## 
+
+## Search for specific product 
+
 # User Story 3
-## Add
+
+## Add products to cart(list)
+
 # User Story 4
 
 ## Update the product price
