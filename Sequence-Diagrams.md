@@ -6,5 +6,5 @@
 # User Story 2
 https://lucid.app/lucidchart/7cb5bba5-3413-4cb2-81f6-e5d776dffdb6/edit?viewport_loc=-78%2C-612%2C2322%2C1103%2C0_0&invitationId=inv_fbcfabea-ff32-4b06-8287-ffd308b1d78a
 # User Story 3 
-
+https://lucid.app/lucidchart/84727ad2-cb60-4574-98c3-78ffc9daa902/edit?viewport_loc=-254%2C-1063%2C1735%2C824%2C0_0&invitationId=inv_4f9aa958-8c46-46f4-b51f-3d6e40e3553b
 # User Story 4 
