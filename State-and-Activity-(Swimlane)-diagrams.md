@@ -20,6 +20,10 @@
 
 ## Add products to cart(list)
 
+(https://lucid.app/lucidchart/afd4ab25-03d7-4025-8daa-f8848c1f2d35/edit?viewport_loc=147%2C-39%2C1868%2C887%2C0_0&invitationId=inv_9d5aa5c1-89b2-4c70-85c0-2d29c0f56623)
+
+(https://lucid.app/lucidchart/7eda2c40-7e57-4a35-b4f3-f09d521a1614/edit?view_items=bt2DXRUhCOYw&invitationId=inv_0038211c-4096-4b93-9d9d-7969d2b00f24)
+
 # User Story 4
 
 ## Update the product price
