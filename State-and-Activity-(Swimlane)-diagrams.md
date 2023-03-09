@@ -2,8 +2,9 @@
 
 ## Purchase a product 
 
+(https://lucid.app/lucidchart/ed048f80-8c27-4f05-a031-0247d843e9a9/edit?viewport_loc=-18%2C84%2C1707%2C811%2C0_0&invitationId=inv_d03abd64-cc02-472f-b9d4-d139dfc72c14)
 
-https://lucid.app/lucidchart/9b4962d1-4ba1-4a1d-abfb-bd6d23b33be9/edit?viewport_loc=-757%2C-6535%2C2988%2C1419%2C0_0&invitationId=inv_3e822b98-afb2-4f26-9525-dd2ddf44e8fe
+(https://lucid.app/lucidchart/9b4962d1-4ba1-4a1d-abfb-bd6d23b33be9/edit?viewport_loc=-757%2C-6535%2C2988%2C1419%2C0_0&invitationId=inv_3e822b98-afb2-4f26-9525-dd2ddf44e8fe)
 
 # User Story 2 
 
