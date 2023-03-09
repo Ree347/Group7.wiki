@@ -10,6 +10,12 @@
 
 ## Search for specific product 
 
+(https://lucid.app/lucidchart/b931ad48-ea37-4814-a57b-f5fa8c998c69/edit?viewport_loc=52%2C-6%2C1707%2C811%2C0_0&invitationId=inv_119fafce-6147-4cd6-a5f7-e892752868a5)
+
+(https://lucid.app/lucidchart/2d6b3e9d-fa3d-4418-877a-26724d93473f/edit?viewport_loc=-683%2C-461%2C3041%2C1445%2C0_0&invitationId=inv_821f77d1-72f7-41a8-875c-2301a04b8dd5)
+
+
+
 # User Story 3
 
 ## Add products to cart(list)
