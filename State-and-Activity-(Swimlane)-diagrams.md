@@ -44,3 +44,12 @@
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=ER1C-OxE-Mxv#)
 
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=rD2zfKlzBGWn#)
+
+# User Story 7
+
+# User Story 8
+
+# User Story 9
+
+# User Story 10
+[activity](https://lucid.app/lucidchart/cd8fb673-dd83-40ee-a32c-323423fa12b9/edit?viewport_loc=-73%2C229%2C1284%2C680%2C0_0&invitationId=inv_b0d0d123-98bc-4a65-b4c7-3f5d942e3559)
