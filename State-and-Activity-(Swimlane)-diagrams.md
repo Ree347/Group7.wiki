@@ -46,10 +46,18 @@
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=rD2zfKlzBGWn#)
 
 # User Story 7
+## Delete Account
+https://lucid.app/lucidchart/e9f5dd03-dccf-4201-b51e-1d3e8673f242/edit?viewport_loc=-776%2C-423%2C2881%2C1420%2C0_0&invitationId=inv_4463dabd-9734-4767-8d07-d12a915e00bf
+https://lucid.app/lucidchart/c11e6115-ac98-404f-943a-a214d77da5ad/edit?viewport_loc=-212%2C60%2C2760%2C1360%2C0_0&invitationId=inv_2e02b35e-29aa-4358-aa75-774216b84cf9
 
 # User Story 8
-
+## View Sales
+https://lucid.app/lucidchart/e9f5dd03-dccf-4201-b51e-1d3e8673f242/edit?viewport_loc=-682%2C-316%2C2881%2C1420%2Cw86DtQ8aQxLz&invitationId=inv_4463dabd-9734-4767-8d07-d12a915e00bf
+https://lucid.app/lucidchart/c11e6115-ac98-404f-943a-a214d77da5ad/edit?viewport_loc=-10%2C225%2C1645%2C811%2COqZDsICd.c0u&invitationId=inv_2e02b35e-29aa-4358-aa75-774216b84cf9
 # User Story 9
+## View Accounts
+https://lucid.app/lucidchart/e9f5dd03-dccf-4201-b51e-1d3e8673f242/edit?viewport_loc=-709%2C-583%2C3031%2C1494%2CG86DhW.fIuA4&invitationId=inv_4463dabd-9734-4767-8d07-d12a915e00bf
+https://lucid.app/lucidchart/c11e6115-ac98-404f-943a-a214d77da5ad/edit?viewport_loc=-10%2C217%2C1645%2C811%2CfxZDoiA7sT2Z&invitationId=inv_2e02b35e-29aa-4358-aa75-774216b84cf9
 
 # User Story 10
 ### Click Links
