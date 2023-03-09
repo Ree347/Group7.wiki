@@ -52,4 +52,7 @@
 # User Story 9
 
 # User Story 10
-[activity](https://lucid.app/lucidchart/cd8fb673-dd83-40ee-a32c-323423fa12b9/edit?viewport_loc=-73%2C229%2C1284%2C680%2C0_0&invitationId=inv_b0d0d123-98bc-4a65-b4c7-3f5d942e3559)
+###Click Links
+[Activity](https://lucid.app/lucidchart/cd8fb673-dd83-40ee-a32c-323423fa12b9/edit?viewport_loc=-73%2C229%2C1284%2C680%2C0_0&invitationId=inv_b0d0d123-98bc-4a65-b4c7-3f5d942e3559)
+
+[State](https://lucid.app/lucidchart/cd8fb673-dd83-40ee-a32c-323423fa12b9/edit?viewport_loc=-59%2C163%2C1284%2C680%2C6y6Dr33KC0VY&invitationId=inv_b0d0d123-98bc-4a65-b4c7-3f5d942e3559)
