@@ -15,4 +15,6 @@ https://lucid.app/lucidchart/b22a5802-5021-4826-9ed1-4eb938277962/edit?viewport_
 # User Story 8 
 https://lucid.app/lucidchart/93cb66a3-cfbd-416d-8172-437abbbbf834/edit?view_items=JxnFboaHRNQg&invitationId=inv_c36b9248-5416-4ee8-ace9-38bc8bc0e028
 # User Story 9  
+https://lucid.app/lucidchart/93cb66a3-cfbd-416d-8172-437abbbbf834/edit?viewport_loc=-15%2C-1312%2C2072%2C984%2C0_0&invitationId=inv_c36b9248-5416-4ee8-ace9-38bc8bc0e028
 # User Story 10
+https://lucid.app/lucidchart/a2d88489-687d-480b-89b3-8a2cde18af68/edit?view_items=p8nFwYrdFzcx&invitationId=inv_31a30b8b-e495-4198-aba5-2d4c7e02751e
