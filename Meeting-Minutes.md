@@ -14,18 +14,18 @@
 - Worked on SRS Sheet 
 
 # February 14th, 2023:
--Did a task breakdown for Sprint 2 documents
--Began working on our individual tasks
--Goals for the next meeting:
+- Did a task breakdown for Sprint 2 documents
+- Began working on our individual tasks
+- Goals for the next meeting:
       - Have at least one completed sequence, activity, and state diagram completed for review
 
-#February 21st, 2023:
--Continued working on individual tasks
--Cleared up confusion between state diagrams and activity diagrams
+# February 21st, 2023:
+- Continued working on individual tasks
+- Cleared up confusion between state diagrams and activity diagrams
 
-#March 9th, 2023:
--Met with instructor to review completed work
--Made appropriate changes
+# March 9th, 2023:
+- Met with instructor to review completed work
+- Made appropriate changes
 
-#March 20, 2023:
--Reviewed all components before the deadline
+# March 20, 2023:
+- Reviewed all components before the deadline
