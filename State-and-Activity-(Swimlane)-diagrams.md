@@ -29,8 +29,6 @@
 ## Update the product price
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=FCZFYX6x-Bh9#)
 
--Opt(https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=fjvBCgxAbPY3#)
-
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=KgozGf8WLUaq#)
 
 # User Story 5
@@ -38,16 +36,12 @@
 ## Create the seller account
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=bA0FCMbQWlzE#)
 
--Opt(https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=FfNBMIQ.dNXO#)
-
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=841zME6DXleP#)
 
 # User Story 6
 
 ## Receive Payment
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=7R0Fuv-ya6YE#)
-
--Opt (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=ER1C-OxE-Mxv#)
 
 (https://lucid.app/lucidchart/0de3c1bc-b36b-4fbc-b46d-4dfc50be5266/edit?invitationId=inv_eea5a203-6247-411f-8e68-f38a2cd83014&page=rD2zfKlzBGWn#)
 
